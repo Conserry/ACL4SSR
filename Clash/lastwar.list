@@ -7,4 +7,5 @@ DOMAIN-SUFFIX,rivergame.net
 DOMAIN-SUFFIX,unity3d.com
 DOMAIN-SUFFIX,lastwardev.aihelp.net.cn
 DOMAIN-SUFFIX,lastwar.asia-cdn.com
-DOMAIN,lastwar-fight-report.akamaized.net,🎮 lastwar
+DOMAIN,lastwar-fight-report.akamaized.net
+IP-CIDR,136.107.113.253/32,no-resolve
